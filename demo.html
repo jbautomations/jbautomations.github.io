@@ -38,7 +38,7 @@
 </script>
 
 <link rel="stylesheet" href="site.css?v=9ab0ca1c">
-<script defer src="site.js"></script><script defer src="demo.js?v=pickup1"></script>
+<script defer src="site.js"></script><script defer src="demo.js?v=pickup2"></script>
 </head><body class="inner">
 <header><nav class="wrap"><a class="logo" href="./">JB<span>.</span>Automations</a>
 <button id="menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
@@ -54,10 +54,10 @@
 <select id="scenario" aria-label="Choose an automation to try">
 <option>Appointment reminder</option><option>Google review request</option><option>Missed call text back</option><option>Google review response</option></select>
 <label style="display:flex;align-items:center;gap:12px;font-size:14px;margin-bottom:16px" id="timeRow">Lesson time<select id="time" style="width:auto;margin:0;padding:6px;font-size:14px"><option>3 pm</option><option>9 am</option><option>11 am</option><option>5 pm</option></select></label><div class="flow">
-<div class="event"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="symbol" d="M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7"/></svg></div><div><strong id="trigger">Google Calendar</strong><p id="detail">Mia’s driving lesson · Tomorrow at 3 pm · Westfield Marion, main entrance</p></div></div>
+<div class="event"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="symbol" d="M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7"/></svg></div><div><strong id="trigger">Google Calendar</strong><p id="detail">Mia’s driving lesson · Tomorrow at 3 pm · [ Arranged location ]</p></div></div>
 <div class="line"></div>
 <div class="event" id="result" aria-live="polite"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4H21V18H9L3 22ZM7 9H17M7 13H14"/></svg></div>
-<div><strong id="action">SMS reminder</strong><p id="message">Hi Mia, your driving lesson is tomorrow at 3 pm. Meet your instructor at the main entrance to Westfield Marion. Reply YES to confirm.</p></div></div>
+<div><strong id="action">SMS reminder</strong><p id="message">Hi Mia, your driving lesson is tomorrow at 3 pm. Meet your instructor at [ Arranged location ]. Reply YES to confirm. Call us if you have any questions.</p></div></div>
 </div>
 <button id="run"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3L21 12L6 21Z"/></svg><span id="play">Run demo</span></button>
 <small>Simulation only. No texts or reviews are sent.</small>
