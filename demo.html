@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo | JB Automations Australia</title>
+<meta name="description" content="Try four interactive examples of SMS and Google review automation for Australian businesses using sample bookings.">
+<meta name="author" content="JB Automations">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Demo | JB Automations Australia">
+<meta property="og:description" content="Try four interactive examples of SMS and Google review automation for Australian businesses using sample bookings.">
+<meta property="og:url" content="https://jbautomations.github.io/demo.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jbautomations.github.io/demo.html">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "JB Automations",
+  "description": "Appointment reminders, missed call texts and Google review automation for Australian businesses.",
+  "url": "https://jbautomations.github.io",
+  "telephone": "+61466337508",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rundle Street",
+    "addressLocality": "Adelaide",
+    "addressRegion": "SA",
+    "postalCode": "5000",
+    "addressCountry": "AU"
+  },
+  "areaServed": {"@type":"Country","name":"Australia"},
+  "serviceType": "Business Automation",
+  "priceRange": "$$"
+}
+</script>
+
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script><script defer src="demo.js"></script>
+</head><body class="inner">
+<header><nav class="wrap"><a class="logo" href="./">JB<span>.</span>Automations</a>
+<button id="menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
+<div class="row" id="links"><a href="./">Home</a>
+<a href="how-it-works.html">How it works</a>
+<a href="demo.html" aria-current="page">Demo</a>
+<a href="pricing.html">Pricing</a>
+<a href="faq.html">FAQ</a></div>
+<a class="btn" href="https://jbautomations.simplybook.net">Book a free call →</a></nav></header>
+<main><section class="hero" id="how"><canvas aria-hidden="true" id="waves"></canvas>
+<div class="wrap grid">
+<div class="intro"><div class="label">Interactive demo</div><h1 class="demo-title">Try a sample<br><em>automation.</em></h1><p>Choose one of four examples and select Run demo. For a reminder, change the lesson time to see how the text updates.</p><div class="actions"><a class="btn" href="pricing.html">Compare plans →</a></div></div><div id="demo">
+<div class="row"><h2>Automation demo</h2><span class="status">Interactive</span></div>
+<select id="scenario" aria-label="Choose an automation to try">
+<option>Appointment reminder</option><option>Google review request</option><option>Missed call text back</option><option>Google review response</option></select>
+<label style="display:flex;align-items:center;gap:12px;font-size:14px;margin-bottom:16px" id="timeRow">Lesson time<select id="time" style="width:auto;margin:0;padding:6px;font-size:14px"><option>3 pm</option><option>9 am</option><option>11 am</option><option>5 pm</option></select></label><div class="flow">
+<div class="event"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path id="symbol" d="M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7"/></svg></div><div><strong id="trigger">Google Calendar</strong><p id="detail">Mia’s driving lesson · Tomorrow at 3 pm</p></div></div>
+<div class="line"></div>
+<div class="event" id="result" aria-live="polite"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4H21V18H9L3 22ZM7 9H17M7 13H14"/></svg></div>
+<div><strong id="action">SMS reminder</strong><p id="message">Hi Mia, your driving lesson is tomorrow at 3 pm. Reply YES to confirm or call us to reschedule.</p></div></div>
+</div>
+<button id="run"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3L21 12L6 21Z"/></svg><span id="play">Run demo</span></button>
+<small>Simulation only. No texts or reviews are sent.</small>
+</div></div></section>
+</main><footer><div class="wrap"><a class="logo" href="./">JB<span>.</span>Automations</a><span>Serving businesses Australia-wide</span><a href="tel:+61466337508">0466 337 508</a><a class="btn" href="https://jbautomations.simplybook.net">Book a free call →</a></div></footer></body></html>
