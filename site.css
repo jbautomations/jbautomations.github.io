@@ -112,3 +112,19 @@ nav .row a{padding:10px}
 }
 @media(max-width:470px){nav .btn{display:none}.intro .actions{gap:12px}}
 
+
+.bookings{display:flex;flex-wrap:wrap;gap:10px}
+.bookings .btn{display:inline-flex;padding:13px 16px;white-space:nowrap}
+.bookings .outline{background:transparent;color:white;border:1px solid #81958b}
+nav .row .btn:not(.outline):hover,footer .btn:not(.outline):hover{color:var(--ink)}
+nav .row{gap:clamp(16px,2vw,32px)}
+@media(max-width:1100px){
+ #menu{display:block;background:transparent;color:white;border:1px solid #ffffff66;padding:10px}
+ nav .row{display:none}
+ nav .row.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;inset:100% 0 auto;background:#111814;padding:14px;gap:0;border-radius:0 0 14px 14px;max-height:calc(100dvh - 90px);overflow:auto}
+ nav .row a{padding:10px}
+ nav .bookings{margin-top:10px}
+ nav .bookings .btn{margin:0;flex:1}
+}
+@media(max-width:500px){.bookings{width:100%;flex-direction:column}}
+
