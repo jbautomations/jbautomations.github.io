@@ -128,3 +128,5 @@ nav .row{gap:clamp(16px,2vw,32px)}
 }
 @media(max-width:500px){.bookings{width:100%;flex-direction:column}}
 
+
+:is(.bookings,.actions) .btn[href="consultation.html"]{background:#ff831f;color:var(--ink)}
