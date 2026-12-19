@@ -1,7 +1,7 @@
 
 const el=id=>document.getElementById(id);
 const examples=[
-['Google Calendar','Mia’s driving lesson · Tomorrow at 3 pm','SMS reminder','Hi Mia, your driving lesson is tomorrow at 3 pm. Reply YES to confirm or call us to reschedule.','Reading calendar booking…',el('symbol').getAttribute('d')],
+['Google Calendar','Mia’s driving lesson · Tomorrow at 3 pm · Westfield Marion, main entrance','SMS reminder','Hi Mia, your driving lesson is tomorrow at 3 pm. Meet your instructor at the main entrance to Westfield Marion. Reply YES to confirm.','Reading calendar booking…',el('symbol').getAttribute('d')],
 ['Lesson completed','Mia · Today at 4 pm','Google review request','Thanks for driving with us today, Mia. How was your lesson? Share your experience here: [Google review link]','Preparing review link…','M4 12L10 18L20 6'],
 ['Missed call','New enquiry · Today at 11 am','Automatic SMS reply','Thanks for calling. We’re out teaching a lesson. Reply with your question or choose a time here: [booking link]','Detecting missed call…','M3 5L10 12L21 2M3 11V5H9M2 20Q12 10 22 20L19 23L15 20V18M5 23L9 20V18'],
 ['New Google review','Mia · “Parallel parking finally makes sense. Thanks for being so patient.”','Public response','Thanks, Mia. We’re glad the parking practice helped. Enjoy putting those new skills to use on the road.','Reading review…','M12 2L15 9L22 10L17 15L18 22L12 18L6 22L7 15L2 10L9 9Z']
