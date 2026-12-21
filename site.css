@@ -130,3 +130,21 @@ nav .row{gap:clamp(16px,2vw,32px)}
 
 
 :is(.bookings,.actions) .btn[href="consultation.html"]{background:#ff831f;color:var(--ink)}
+
+/* Discoverable service and industry pages */
+.seo-section{padding-block:50px!important}
+.seo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.seo-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;border:1px solid var(--edge);border-radius:16px;padding:24px;background:#f8fbf9}
+.seo-card h2,.seo-card h3{font-size:25px!important;line-height:1.18!important;margin:0!important;letter-spacing:-.035em!important}
+.seo-card p,.seo-lead{color:#45534b;max-width:760px}
+a.seo-card:hover{border-color:#08763c;background:#edfff4}
+.seo-card .more{margin-top:auto}
+.seo-hero-content{padding-block:65px;max-width:1140px}
+.seo-hero h1{max-width:900px;font-size:clamp(39px,6vw,76px);overflow-wrap:anywhere}
+.seo-hero p{color:#c7d0cb;max-width:760px;font-size:20px}
+.seo-example{margin-top:25px;background:#edfff4;border:1px solid #89dfa9;border-radius:16px;padding:24px}
+.seo-example blockquote{font-size:20px;max-width:760px;margin:16px 0;font-weight:600}
+.seo-example p{margin-bottom:12px;color:#45534b}
+footer .seo-footer-links{border-top:1px solid #ffffff24;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:flex-start;padding-block:18px}
+footer .seo-footer-links a{color:#c7d0cb;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.seo-grid{grid-template-columns:1fr}.seo-hero-content{padding-block:45px}.seo-card{padding:20px}.seo-hero p{font-size:17px}}
