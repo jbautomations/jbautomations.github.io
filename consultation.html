@@ -143,7 +143,7 @@ button:disabled{cursor:default;background:#e1e9e5;color:#56615a}
 .choices input{width:auto;margin:0;accent-color:#08763e}
 </style>
 <header><nav class="wrap"><a class="logo" href="https://jbautomations.github.io/">JB<span>.</span>Automations</a><a href="tel:+61466337508">0466 337 508</a></nav></header>
-<main class="wrap grid"><div class="intro"><div class="label" style="color:var(--green)">Free consultation · Google Meet</div><h1>Let’s talk<br><em>automation.</em></h1><p>Tell us what takes up the most time in your business. We’ll use the call to explore what you could automate within your budget.</p></div>
+<main class="wrap grid"><div class="intro"><div class="label" style="color:var(--green)">Free consultation · Google Meet</div><h1>Let’s talk<br><em>automation.</em></h1><p>Tell us what takes up the most time in your business. We’ll explore how your preferred plan could help.</p></div>
 <form id="booking" method="post">
 <div id="first"><div class="label">Step 1 of 2</div><h2>Your details</h2>
 <label>Full name<input id="client" autocomplete="name" required maxlength="90" pattern=".*\S.*"></label>
@@ -154,7 +154,7 @@ button:disabled{cursor:default;background:#e1e9e5;color:#56615a}
 </div></fieldset>
 <label id="mobileRow" hidden>Mobile number<input type="tel" id="mobile" autocomplete="tel" maxlength="24" placeholder="04XX XXX XXX or +61 4XX XXX XXX" disabled></label>
 <label id="emailRow">Email address<input type="email" id="email" autocomplete="email" required maxlength="200"></label>
-<label>Monthly budget (AUD)<select id="budget" required><option value="">Select a range</option><option>Under $150</option><option>$150 – $319</option><option>$320 – $999</option><option>$1,000 or more</option><option>Still deciding</option></select></label>
+<label>Interested plan<select id="plan" required><option value="">Select a plan</option><option>Essentials – $150/month</option><option>Complete – $320/month</option></select></label>
 <label>What should we focus on during the meeting?<textarea id="focus" required rows="3" maxlength="800" placeholder="For example, following up on missed calls while I’m with clients"></textarea></label>
 <button>Choose a time →</button><small>30 minutes · We’ll confirm your time and send your Google Meet link using your chosen method.</small></div>
 <div id="second" hidden><div class="label">Step 2 of 2</div><h2>Choose a time</h2>
@@ -217,7 +217,7 @@ function render(){
  const b=document.createElement('button');b.type='button';b.textContent=fmt(t,{timeStyle:'short'});b.setAttribute('aria-pressed',false);
  b.onclick=()=>{
  clearNotice();chosen=t;$('send').disabled=false;for(const el of $('slots').children)el.setAttribute('aria-pressed',el===b);
- $('summary').hidden=false;$('summary').textContent=[$('client').value,...Object.values(contact()),$('budget').value+' · monthly budget',$('focus').value,adelaide(t),'Your local time: '+localTime(t)].join('\n');
+ $('summary').hidden=false;$('summary').textContent=[$('client').value,...Object.values(contact()),'Interested plan: '+$('plan').value,$('focus').value,adelaide(t),'Your local time: '+localTime(t)].join('\n');
  };
  $('slots').append(b);
  }
@@ -229,7 +229,7 @@ $('booking').onsubmit=async e=>{
  if(!$('first').hidden){$('first').hidden=true;$('second').hidden=false;render();$('day').focus();$('booking').scrollIntoView({block:'start'});return;}
  if(!chosen||$('send').disabled)return;
  if(chosen<=new Date()){render();$('notice').textContent='That time has passed. Please select a later time.';return}
- const data={name:$('client').value.trim(),...contact(), 'Requested time':adelaide(chosen),'Duration':'30 minutes','Client local time':localTime(chosen),'Monthly budget AUD':$('budget').value,'Meeting focus':$('focus').value.trim()};
+ const data={name:$('client').value.trim(),...contact(), 'Requested time':adelaide(chosen),'Duration':'30 minutes','Client local time':localTime(chosen),'Interested plan':$('plan').value,'Meeting focus':$('focus').value.trim()};
  const subject='Google Meet request – '+adelaide(chosen);
  clearNotice();
  const controls=document.querySelectorAll('#second button,#day');
