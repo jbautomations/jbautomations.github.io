@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appointment no-show cost calculator | JB Automations</title>
+<meta name="description" content="Estimate what empty appointments cost each month and how many extra attended bookings would cover a monthly plan. Use your own numbers in Australian dollars.">
+<meta name="author" content="JB Automations">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Appointment no-show cost calculator | JB Automations">
+<meta property="og:description" content="Estimate what empty appointments cost each month and how many extra attended bookings would cover a monthly plan. Use your own numbers in Australian dollars.">
+<meta property="og:url" content="https://jbautomations.github.io/no-show-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JB Automations">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Appointment no-show cost calculator | JB Automations">
+<meta name="twitter:description" content="Estimate what empty appointments cost each month and how many extra attended bookings would cover a monthly plan. Use your own numbers in Australian dollars.">
+<link rel="canonical" href="https://jbautomations.github.io/no-show-calculator.html">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://jbautomations.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JB Automations Australia · SMS appointment reminders and follow-ups">
+<meta name="twitter:image" content="https://jbautomations.github.io/share.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jbautomations.github.io/#organization",
+      "name": "JB Automations",
+      "url": "https://jbautomations.github.io/",
+      "telephone": "+61466337508",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Australia"
+      },
+      "description": "Appointment reminder, Google review follow-up and missed-call automation for Australian appointment-based businesses.",
+      "logo": "https://jbautomations.github.io/apple-touch-icon.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jbautomations.github.io/#website",
+      "url": "https://jbautomations.github.io/",
+      "name": "JB Automations",
+      "publisher": {
+        "@id": "https://jbautomations.github.io/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jbautomations.github.io/no-show-calculator.html#webpage",
+      "url": "https://jbautomations.github.io/no-show-calculator.html",
+      "name": "Appointment no-show cost calculator | JB Automations",
+      "description": "Estimate what empty appointments cost each month and how many extra attended bookings would cover a monthly plan. Use your own numbers in Australian dollars.",
+      "isPartOf": {
+        "@id": "https://jbautomations.github.io/#website"
+      },
+      "about": {
+        "@id": "https://jbautomations.github.io/#organization"
+      },
+      "inLanguage": "en-AU",
+      "breadcrumb": {
+        "@id": "https://jbautomations.github.io/no-show-calculator.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jbautomations.github.io/no-show-calculator.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jbautomations.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://jbautomations.github.io/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Appointment no-show cost calculator",
+          "item": "https://jbautomations.github.io/no-show-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="site.css?v=resources1">
+<script defer src="site.js?v=resources1"></script>
+</head><body class="inner"><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a class="logo" href="./">JB<span>.</span>Automations</a>
+<button id="menu" aria-controls="links" aria-expanded="false">Menu ☰</button>
+<div class="row" id="links"><a href="./">Home</a>
+<a href="how-it-works.html">How it works</a>
+<a href="demo.html">Try demo</a>
+<a href="pricing.html">Pricing</a>
+<a href="guides.html">Guides</a>
+<a href="faq.html">FAQ</a><div class="bookings"><a class="btn" style="background-color:#ff831f;color:#090c0b" href="consultation.html">Book a free call →</a><a class="btn outline" href="https://jbautomations.simplybook.net">Book a free demo →</a></div></div></nav></header><main id="main"><section class="hero seo-hero"><div class="wrap seo-hero-content"><div class="crumb"><a href="./">Home</a> / <a href="guides.html">Guides</a></div><div class="label">JB Automations · Practical guides</div><h1>Appointment no-show cost calculator</h1><p>Estimate what empty appointments cost each month and how many extra attended bookings would cover a monthly plan. Use your own numbers in Australian dollars.</p></div></section><section class="wrap seo-section"><div class="estimate"><div>
+<h2>Your monthly figures</h2>
+<label>Unfilled appointments<input id="misses" type="number" min="0" max="100000" step="1" value="5" required></label>
+<label>Amount kept per recovered booking (AUD)<input type="number" id="margin" min="0.01" max="1000000" step="0.01" value="75" required></label>
+<p>Subtract variable costs and any cancellation fee you already kept from the appointment price.</p>
+<label>Monthly plan<select id="cost"><option value="150">Essentials · $150</option><option value="320">Complete · $320</option></select></label>
+</div><div class="resultbox" aria-live="polite"><div class="label">Potential monthly loss</div><output id="loss">$375</output><p id="breakeven">Recovering 2 bookings would cover the $150 monthly fee.</p><a class="btn" href="pricing.html">Compare plans →</a></div></div>
+<small>Estimates only. These figures stay in your browser. No personal details are needed.</small></section><section class="wrap reading"><h2>Which appointments count?</h2><p>Include missed or cancelled appointments that left a genuine opening in the diary. If the time was filled by another paying customer, leave that slot out. If your services have different margins, calculate each service separately.</p><h2>Worked example</h2><p>A $100 session costs $15 in supplies and would have earned you a $10 cancellation fee if missed. Recovering it adds $75. Five unfilled sessions represent $375 in potential lost contribution. At $75 per session, two extra attended sessions cover Essentials. Complete would take five.</p><h2>How to check the estimate</h2><p>Divide the monthly fee by the amount kept per booking and round up to a whole appointment. Compare your actual attendance over similar months. Record the number of scheduled visits as well as missed visits so a busier month does not distort the picture. Account for any additional costs separately.</p></section><section class="wrap seo-section"><h2>Explore next</h2><div class="seo-grid"><a class="seo-card" href="appointment-reminder-automation.html"><h3>Automated SMS Appointment Reminders for Australian Businesses</h3><p>Reduce avoidable no-shows with personalised 24-hour SMS appointment reminders for supported booking calendars. See how JB Automations works.</p><span class="more">Explore →</span></a><a class="seo-card" href="pricing.html"><h3>Appointment Reminder &amp; Review Automation Pricing</h3><p>Compare Australian automation plans: Essentials $150/month, Complete $320/month and custom Growth Operation $1,000/month. Discuss your setup.</p><span class="more">Explore →</span></a></div></section></main><footer><div class="wrap"><a class="logo" href="./">JB<span>.</span>Automations</a><span>Serving businesses Australia-wide</span><a href="tel:+61466337508">0466 337 508</a><div class="bookings"><a class="btn" style="background-color:#ff831f;color:#090c0b" href="consultation.html">Book a free call →</a><a class="btn outline" href="https://jbautomations.simplybook.net">Book a free demo →</a></div></div><div class="wrap seo-footer-links"><a href="industries.html">Industries</a> <a href="appointment-reminder-automation.html">SMS reminders</a> <a href="google-review-automation.html">Google reviews</a> <a href="missed-call-text-back.html">Missed calls</a> <a href="website-booking-automation.html">Website upgrades</a> <a href="no-show-calculator.html">No-show calculator</a> <a href="about.html">About &amp; contact</a></div></footer></body></html>

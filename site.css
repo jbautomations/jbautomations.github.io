@@ -148,3 +148,51 @@ a.seo-card:hover{border-color:#08763c;background:#edfff4}
 footer .seo-footer-links{border-top:1px solid #ffffff24;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:flex-start;padding-block:18px}
 footer .seo-footer-links a{color:#c7d0cb;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.seo-grid{grid-template-columns:1fr}.seo-hero-content{padding-block:45px}.seo-card{padding:20px}.seo-hero p{font-size:17px}}
+
+/* Industry guides and customer tools */
+.skip{position:fixed;left:12px;top:-120px;z-index:10;padding:12px 18px;background:white;color:var(--ink)}
+.skip:focus{top:10px}
+.crumb{font-size:14px;color:#e3f0e9;margin-bottom:32px;word-spacing:6px}
+.crumb a,.sources a,.inline{text-decoration:underline;text-underline-offset:4px}
+.crumb a:hover{color:var(--green)}
+.sources{padding:0 0 48px}
+.directory{margin-top:-20px}
+.playbook,.estimate{display:grid;grid-template-columns:1.25fr 1fr;gap:7%;align-items:start;padding-top:58px}
+.playbook aside{min-width:0}
+.playbook .seo-example{margin:0 0 14px}
+.playbook aside>p,.estimate p{color:#45534b}
+.copyarea h2,.wrap.reading h2,.wrap .estimate h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.04em;line-height:1.12;margin:32px 0 14px}
+.copyarea h2:first-child,.reading h2:first-child,.wrap .estimate h2{margin-top:0}
+.copyarea p,.reading p{font-size:18px;color:#35463d;line-height:1.65}
+.reading.wrap{max-width:750px;padding-block:46px}
+.reading.compact{padding-block:0}
+.copy{padding:11px 16px;background:var(--ink);color:white}
+.copy+span{display:inline-block;margin-left:10px;font-size:14px}
+.estimate{padding:0;align-items:stretch}
+.estimate input{display:block;width:100%;padding:12px;border:1px solid #98aaa0;border-radius:9px;font:400 18px Arial;margin-top:6px}
+.estimate label{font-weight:600;display:block;margin-top:20px}
+.estimate label select{margin:6px 0 0}
+.estimate div>p{font-size:15px;margin-top:9px}
+.resultbox{background:#0a1911;color:white;border-radius:18px;padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0}
+.resultbox .label{color:var(--green)}
+.resultbox output{font-size:clamp(36px,5vw,62px);font-weight:bold;letter-spacing:-.05em;overflow-wrap:anywhere;max-width:100%}
+.estimate .resultbox p{font-size:19px;color:#edfff4;margin:4px 0 28px}
+section.wrap h2.plan-title{font-size:25px;letter-spacing:-1px;margin:0;line-height:1.55}
+.home h1{font-size:clamp(48px,5.65vw,76px)}
+nav .row{gap:clamp(12px,1.65vw,24px)}
+@media(max-width:1180px){
+ #menu{display:block;background:transparent;color:white;border:1px solid #ffffff66;padding:10px}
+ nav .row{display:none}
+ nav .row.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;inset:100% 0 auto;background:#111814;padding:14px;gap:0;border-radius:0 0 14px 14px;max-height:calc(100dvh - 90px);overflow:auto}
+ nav .row a{padding:10px}
+ nav .bookings{margin-top:10px}
+ nav .bookings .btn{margin:0;flex:1}
+}
+@media(max-width:800px){
+ .playbook,.estimate{grid-template-columns:minmax(0,1fr);gap:24px}
+ .home h1{font-size:clamp(40px,10.8vw,65px)}
+ .reading.wrap,.playbook{padding-top:32px}
+ .reading.compact{padding:0}
+ .seo-example{padding:19px}
+ .seo-hero h1{font-size:clamp(34px,8vw,48px)}
+}

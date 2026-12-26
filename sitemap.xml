@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jbautomations.github.io/</loc></url>
-  <url><loc>https://jbautomations.github.io/how-it-works.html</loc></url>
-  <url><loc>https://jbautomations.github.io/demo.html</loc></url>
-  <url><loc>https://jbautomations.github.io/pricing.html</loc></url>
-  <url><loc>https://jbautomations.github.io/faq.html</loc></url>
-  <url><loc>https://jbautomations.github.io/driving-school-automation.html</loc></url>
-  <url><loc>https://jbautomations.github.io/physio-clinic-appointment-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/about.html</loc></url>
   <url><loc>https://jbautomations.github.io/appointment-reminder-automation.html</loc></url>
+  <url><loc>https://jbautomations.github.io/barber-booking-automation.html</loc></url>
+  <url><loc>https://jbautomations.github.io/beauty-clinic-appointment-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/chiropractic-appointment-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/demo.html</loc></url>
+  <url><loc>https://jbautomations.github.io/dental-appointment-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/driving-school-automation.html</loc></url>
+  <url><loc>https://jbautomations.github.io/faq.html</loc></url>
+  <url><loc>https://jbautomations.github.io/google-calendar-reminder-setup.html</loc></url>
   <url><loc>https://jbautomations.github.io/google-review-automation.html</loc></url>
+  <url><loc>https://jbautomations.github.io/google-review-request-guide.html</loc></url>
+  <url><loc>https://jbautomations.github.io/guides.html</loc></url>
+  <url><loc>https://jbautomations.github.io/hair-salon-booking-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/how-it-works.html</loc></url>
+  <url><loc>https://jbautomations.github.io/industries.html</loc></url>
+  <url><loc>https://jbautomations.github.io/mechanic-booking-reminders.html</loc></url>
   <url><loc>https://jbautomations.github.io/missed-call-text-back.html</loc></url>
+  <url><loc>https://jbautomations.github.io/no-show-calculator.html</loc></url>
+  <url><loc>https://jbautomations.github.io/personal-trainer-session-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/physio-clinic-appointment-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/pricing.html</loc></url>
+  <url><loc>https://jbautomations.github.io/real-estate-inspection-reminders.html</loc></url>
+  <url><loc>https://jbautomations.github.io/sms-reminder-templates.html</loc></url>
+  <url><loc>https://jbautomations.github.io/website-booking-automation.html</loc></url>
 </urlset>
